@@ -1,0 +1,6 @@
+{
+  "name": "Aetheria Studio",
+  "description": "An interactive digital art experience where users control dynamic, smoke-like color linear gradients and particle visualizations in real time using webcam hand gesture tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
